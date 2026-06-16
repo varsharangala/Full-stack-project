@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FullstackWebApplication")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+045d71213d74866796643673cd270331537c0adb")]
 [assembly: System.Reflection.AssemblyProductAttribute("FullstackWebApplication")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FullstackWebApplication")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
